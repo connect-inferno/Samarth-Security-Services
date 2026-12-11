@@ -49,7 +49,7 @@ export const contact = {
   phone: '+919960099953',
   phoneDisplay: '+91 99600 99953',
   whatsapp: '919960099953',
-  email: 'samarthmultiservices1100@gmail.com',
+  email: 'ss.office@gadadegroup.in',
   instagram: 'https://instagram.com/gadade_group',
   instagramHandle: '@gadade_group',
 };

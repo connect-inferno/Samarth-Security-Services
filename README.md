@@ -161,7 +161,7 @@ client before publishing their name or logo.
 ## Wiring up the contact form
 
 The form in `components/Contact.tsx` currently opens the visitor's email client via `mailto:`
-to `samarthmultiservices1100@gmail.com` — zero backend needed. To capture submissions instead,
+to `ss.office@gadadegroup.in` — zero backend needed. To capture submissions instead,
 see the comment block at the top of that file (Formspree or Resend + an API route).
 
 ---
